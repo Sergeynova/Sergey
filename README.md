@@ -15,3 +15,4 @@ My profile
 - **GitHub:** https://github.com/username
 - **LinkedIn:** https://linkedin.com/in/your-profile
 - **Email:** your.email@example.com
+- ## სექცია: Bio, Tech Stack, პროექტები, კონტაქტი.
